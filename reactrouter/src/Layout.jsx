@@ -7,6 +7,9 @@ function Layout() {
   return (
     <>
     <Header/>
+    <Header/>
+    <Header/>
+    <Header/>
     <Outlet/>
     <Footer/>
     </>
